@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1600" viewBox="0 0 1440 1600" role="img" aria-label="Kariyer: Klasik ve Alternatif Modeller">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3F4F6"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <style><![CDATA[
+      .title { font: 800 48px Inter, system-ui; fill:#0f172a; }
+      .subtitle { font: 600 22px Inter, system-ui; fill:#475569; }
+      .label { font: 700 20px Inter, system-ui; fill:#0f172a; }
+      .text  { font: 500 16px Inter, system-ui; fill:#475569; }
+      .card-fill { fill:#ffffff; }
+      .card-stroke { stroke:#e2e8f0; }
+      .icon-dark { fill:#0f172a; }
+      .icon-accent { fill:#f97316; }
+    ]]></style>
+  </defs>
+
+  <rect x="0" y="0" width="1440" height="1600" fill="url(#bg)"/>
+
+  <!-- Header -->
+  <text x="72" y="100" class="title">Klasik ve Alternatif Kariyer Anlayışları</text>
+  <text x="72" y="140" class="subtitle">Klasik merdiven modelinin ötesinde: kafes, sınır tanımaz, portföy, protean, girişimci ve kooperatif tabanlı kariyer modelleri.</text>
+
+  <!-- Split line -->
+  <line x1="720" y1="180" x2="720" y2="1500" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Left: Klasik Kariyer (Merdiven) -->
+  <g id="classic-left">
+    <text x="100" y="210" class="label">Klasik Kariyer Anlayışı</text>
+    <g transform="translate(100,240)">
+      <rect x="0"   y="360" width="160" height="120" fill="#0f172a" opacity="0.10"/>
+      <rect x="160" y="300" width="160" height="180" fill="#0f172a" opacity="0.10"/>
+      <rect x="320" y="240" width="160" height="240" fill="#0f172a" opacity="0.10"/>
+      <rect x="480" y="180" width="160" height="300" fill="#0f172a" opacity="0.10"/>
+      <circle cx="530" cy="150" r="20" class="icon-accent"/>
+      <rect x="518" y="170" width="24" height="42" rx="6" class="icon-accent"/>
+    </g>
+    <text x="100" y="800" class="text"><tspan x="100" dy="0">Merdiven modeli: tek kurum/tek meslek içinde</tspan><tspan x="100" dy="22">hiyerarşik yükseliş; unvan ve ücretin lineer</tspan><tspan x="100" dy="22">artışı esas alınır.</tspan></text>
+  </g>
+
+  <!-- Right: Alternatif Kariyer Kartları -->
+  <g id="cards-right">
+    <!-- Card template spacing: each card 140px apart -->
+    <!-- 1. Kafes -->
+    <g transform="translate(760,220)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <circle cx="40" cy="40" r="12" class="icon-accent"/>
+      <text x="88" y="24" class="label">Kafes (Lattice) Kariyer Modeli</text>
+      <text x="88" y="54" class="text">Yatay/çapraz hareketlerle çok yönlü ilerleme; esneklik sağlar.</text>
+    </g>
+    <!-- 2. Sınır Tanımaz -->
+    <g transform="translate(760,360)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <rect x="28" y="28" width="24" height="24" class="icon-dark"/>
+      <text x="88" y="24" class="label">Sınır Tanımaz (Boundaryless) Modeli</text>
+      <text x="88" y="54" class="text">Farklı kurumlarla proje bazlı çalışma; ağ ve öğrenme artar.</text>
+    </g>
+    <!-- 3. Portföy -->
+    <g transform="translate(760,500)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <polygon points="20,20 40,20 30,40" class="icon-accent"/>
+      <text x="88" y="24" class="label">Portföy (Gig) Kariyer Modeli</text>
+      <text x="88" y="54" class="text">Çoklu gelir akışları: telif, kurgu, eğitim, danışmanlık.</text>
+    </g>
+    <!-- 4. Protean -->
+    <g transform="translate(760,640)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <path d="M20,40 Q30,10 40,40" stroke="#0f172a" stroke-width="4" fill="none"/>
+      <text x="88" y="24" class="label">Protean (Öz-Yönelimli) Modeli</text>
+      <text x="88" y="54" class="text">Değerler/özerklik doğrultusunda sürekli öğrenme ve yön değiştirme.</text>
+    </g>
+    <!-- 5. Girişimci -->
+    <g transform="translate(760,780)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <path d="M20,20 L40,30 L20,40 Z" class="icon-accent"/>
+      <text x="88" y="24" class="label">Girişimci / Creator Gazetecilik Modeli</text>
+      <text x="88" y="54" class="text">Bülten, podcast, YouTube: üyelik, sponsorluk, bağış, ürün.</text>
+    </g>
+    <!-- 6. Kooperatif -->
+    <g transform="translate(760,920)">
+      <rect width="600" height="120" rx="18" class="card-fill"/><rect width="600" height="120" rx="18" fill="none" class="card-stroke"/>
+      <g><circle cx="28" cy="32" r="8" class="icon-dark"/><circle cx="44" cy="32" r="8" class="icon-accent"/></g>
+      <text x="88" y="24" class="label">Kooperatif / Topluluk Modeli</text>
+      <text x="88" y="54" class="text">Üyelik-finansmanlı, yerel odaklı bağımsız üretim.</text>
+    </g>
+  </g>
+</svg>
